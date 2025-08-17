@@ -1,0 +1,45 @@
+.skills-section {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+.skills-section h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill-box {
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 15px 30px;
+  border-radius: 10px;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Professional Color Palette */
+.html { background: #e44d26; }       /* HTML - orange red */
+.css { background: #264de4; }        /* CSS - blue */
+.js { background: #f0db4f; color: #323330; } /* JS - yellow with dark text */
+.spring { background: #6db33f; }     /* Spring Boot - green */
+.mysql { background: #00758f; }      /* MySQL - teal blue */
+.angular { background: #dd0031; }    /* Angular - red */
+.java { background: #f89820; }       /* Java - orange */

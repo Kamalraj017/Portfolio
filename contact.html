@@ -1,0 +1,19 @@
+<section id="contact">
+ <div class="container">
+        <h2>Contact Me</h2>
+
+<form (ngSubmit)="send()" #contactForm="ngForm">
+  <input type="text" [(ngModel)]="form.name" name="name" placeholder="Name" required>
+  <input type="email" [(ngModel)]="form.email" name="email" placeholder="Email" required>
+  <input type="text" [(ngModel)]="form.phone" name="phone" placeholder="Phone">
+  <textarea [(ngModel)]="form.message" name="message" placeholder="Message"></textarea>
+  <textarea [(ngModel)]="form.comments" name="comments" placeholder="Comments"></textarea>
+  <button type="submit" [disabled]="!contactForm.valid">Send</button>
+</form>
+
+
+</div>
+ 
+
+</section>
+

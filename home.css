@@ -1,0 +1,87 @@
+:host{
+    display: block;
+    padding: 20px;
+    margin: 0;
+}
+section {
+    padding: 50px;
+    background-color: #f5f5f5;
+    text-align:center;
+}
+
+h1{
+    margin-bottom: 10px;
+}
+
+h2{
+    margin-bottom: 15px;
+}
+
+p {
+    max-width: 800px;
+    margin:0 auto;
+}
+
+.btn-download-resume{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    font-weight:600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-download-resume:hover{
+    background-color:#0056b3;
+}
+.Links {
+    display: flex;
+    justify-content: center; /* centers horizontally */
+    gap: 20px; /* space between icons */
+    margin: 25px;
+}
+
+.Links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    position: relative;
+    width: 60px; /* smaller clickable area */
+    margin: 0.25rem;
+}
+
+.Links a img {
+    width: 50px; /* smaller icon size */
+    height: auto;
+}
+
+.Links a::before {
+    content: "";
+    position: absolute;
+    background: radial-gradient(#223640 40%, transparent 70%);
+    top: -15px;
+    left: -15px;
+    height: 90px;
+    width: 90px;
+    border-radius: 100%;
+    z-index: -5;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.Links a div.hidden-label {
+    opacity: 0;
+    color: #fff;
+    font-size: 0.75em;
+    transition: opacity 0.3s ease;
+}
+
+.Links a:hover::before,
+.Links a:hover div.hidden-label {
+    opacity: 1;
+}
+
